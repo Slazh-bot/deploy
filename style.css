@@ -1,0 +1,41 @@
+main{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.satu .pertama{
+    font-size:2.1vb;
+    font-family: monospace;
+}
+.satu h1{
+    font-size: 8vb;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    margin-top: -10px;
+}
+
+.satu .kedua{
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:04vb;
+}
+.dua{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px ;
+    flex-direction: column;
+    align-items: end;
+}
+.satu{
+    width: 40%;
+    padding-right: 40px ;
+}
+
+.satu p{
+    font-family:   sans-serif;
+    font-weight: lighter ;
+}
+
+.satu .KETIGA, .dua .KETIGA{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
