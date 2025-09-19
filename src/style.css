@@ -556,5 +556,107 @@ header nav .bungkus1-menu div.menu2  div.alam h1.deskripsi{
 
 
 
+/*  MAIN START  */
 
 
+main .menu1 img{
+    top:10;
+    width:  100%;
+    height: 95%;
+    position: absolute;
+}
+
+main .menu1 h1{
+    position: absolute;
+    display: grid;
+    height: 10vh;
+    width: 10vh;
+    font-family: Inter;
+    color: #ffffff;
+    font-size: 12vh;
+    top: 33%;
+    left: 2%;
+}
+
+main .menu1 img{
+    top:10;
+    width:  100%;
+    height: 95%;
+    position: absolute;
+}
+
+main .menu1 p{
+    position: absolute;
+    display: grid;
+    height: 10vh;
+    width: 109vh;
+    font-family: Inter;
+    color: #ffffff;
+    font-size: medium;
+    top: 65%;
+    left: 2%;
+}
+
+main .menu1 a{
+    position: absolute;
+    display: grid;
+    height: 8vh;
+    width: 40vh;
+    font-family: Inter;
+    color: #ffffff;
+    font-size: medium;
+    top: 80%;
+    left: 2%;
+    background-color: #da3434;
+    border-radius: 1vh;
+}
+
+main .menu1 a:hover{
+    transform: scale(0.8);
+}
+
+main .menu1 .tombol a h1{
+    position: absolute;
+    display: grid;
+    height: 8vh;
+    width: 40vh;
+    font-family: Inter;
+    color: hwb(0 78% 22%);
+    font-size: 3.7vh;
+    top: 23%;
+    font-weight: bold;
+    left: 12%;
+   
+}
+
+main .menu1 hr{
+    border: 1px solid red;
+    position: absolute;
+    left: 0;
+    bottom: 0 ;
+}
+
+main .menu1 .mini-text{
+    position: absolute;
+    gap: 10vh;
+    
+}
+
+main .menu1 .mini-text h1{
+    font-family: DM-Mono;
+    font-size: 5vh;
+}
+
+main .menu1 .textK{
+    display: flex;
+    gap: 10vh;
+    width: 50vh;
+}
+
+
+
+
+
+
+
+/*  MAIN END  */
