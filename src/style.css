@@ -89,7 +89,7 @@ header nav ul.bungkus2 img.arrow{
 header nav .bungkus2-menu{
     width: 300px;
     height: 600px;
-top:-790%;
+top:-800%;
 position: absolute;
 background-color: hsl(0, 0%, 0%);
 right: 22%;
@@ -211,7 +211,7 @@ header nav ul.bungkus3 img{
 header nav .bungkus3-menu{
     width: 300px;
     height: 600px;
-top: -790%;
+top: -800%;
 position: absolute;
 background-color: hsl(0, 0%, 0%);
 right: 9%;
@@ -559,11 +559,15 @@ header nav .bungkus1-menu div.menu2  div.alam h1.deskripsi{
 /*  MAIN START  */
 
 
+.menu1{
+    max-height: 95vh;
+}
+
 main .menu1 img{
     top:10;
     width:  100%;
     height: 95%;
-    position: absolute;
+    position: relative;
 }
 
 main .menu1 h1{
@@ -624,36 +628,73 @@ main .menu1 .tombol a h1{
     color: hwb(0 78% 22%);
     font-size: 3.7vh;
     top: 23%;
+    
     font-weight: bold;
     left: 12%;
    
 }
 
 main .menu1 hr{
-    border: 1px solid red;
-    position: absolute;
+    border: 1px solid #888888;
+    position: relative;
     left: 0;
     bottom: 0 ;
+    margin-bottom: 10vh;
+    width:40vh;
 }
 
 main .menu1 .mini-text{
-    position: absolute;
-    gap: 10vh;
-    
+    position: relative;
+    max-width: 100%;    
+max-height: fit-content;
+margin-top: 79vh;
+
 }
 
 main .menu1 .mini-text h1{
     font-family: DM-Mono;
-    font-size: 5vh;
+    font-size: 2vh;
+    font-weight: lighter;
+    width: max-content;
+    
+    
+}
+
+main .menu1 .mini-text p{
+    font-family: DM-Mono;
+    font-size: 2vh;
+    width: max-content;
+    
+    
 }
 
 main .menu1 .textK{
     display: flex;
-    gap: 10vh;
-    width: 50vh;
+    gap: 25vh;
+    margin-left: 2%;
+    max-width: 40vh;
+    position: relative;
 }
 
+ 
 
+.menu1 .mini-text .link p{
+    font-family: Inter;
+    font-weight: bold;
+    font-size: 2.2vh;
+}
+
+.menu1 .mini-text .link a{
+    max-width:fit-content ;
+    height: fit-content;
+}
+
+.menu1 .mini-text .link img{
+    height: 3vh;
+    width: 3vh;
+    rotate: -40deg;
+    margin-top: 2vh;
+}
 
 
 
