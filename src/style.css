@@ -1120,7 +1120,79 @@ main .article .article4{
 
 
 
+/* MENU 3 START */
 
+main .coloum5{
+      display: flex;
+      gap: 120vh;
+      margin: 35px;
+      flex-shrink: 0;
+    }
+
+    main .coloum5 li{
+      flex-shrink: 0;
+      list-style: none;
+      /* font-size: 35px; */
+      font-weight: bold;
+      text-align: center;
+    }
+
+
+.coloum6{
+    width: 57vh;
+    height: 50vh;
+    display: flex;
+}
+
+
+
+
+ .kartu .coloum6 .images img.g1{
+        width: 38vh;
+        height: 32vh;
+        margin-left:2% ;
+        border-radius: 10px;
+    }
+
+    .kartu .coloum6 .images img.g2{
+        width: 19vh;
+        height: 15vh;
+        margin-left: 20%;
+        border-radius: 10px;
+
+    }
+
+    .kartu .coloum6 .images img.g3{
+       width: 19vh;
+        height: 15vh;
+        margin-left: 20%;
+        margin-top: 7.65%;
+        border-radius: 10px;
+    }
+
+
+
+   .coloum6:hover{
+    border: 3px solid hsl(219, 100%, 50%);
+    width:69vh;
+    
+    
+   }
+
+    .kartu .coloum6 .textI{
+        display: grid;
+        margin-top: 60%;
+        margin-left: 10%; 
+    }
+    
+.kartu{
+    gap: 7%;
+    display: flex;
+    width: 100%;
+}
+
+
+/* COLOUM 5 END */
 
 
 
