@@ -337,7 +337,6 @@ main .main1 {
     }
     
     .artikel h2, .artikel h3, .artikel h4 {
-      /* margin: 15px; */
       margin: 2;
     }
     
@@ -353,8 +352,8 @@ main .main1 {
       font-size: 15px;
       font-weight: 600;
       font-weight: bold;
-      max-width: 400px; /* atur sesuai kebutuhan */
-      line-height: 1.4; /* biar lebih rapi */
+      max-width: 400px;
+      line-height: 1.4;
     }
     
     .artikel h4 {
@@ -362,4 +361,32 @@ main .main1 {
       letter-spacing: 0.3em;
       color: gray;
     }
+  
+    main .coloum4{
+      background-color: black;
+      display: flex;
+      
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-shrink: 0;
+    }
+
+    main .coloum4 .teksnya{
+    color: white;
+    background-color: #000;
+    flex: 1;
+    flex-shrink: 0;
+    }
+
+    .video iframe {
+      width: 110vh;
+      height: 70vh;  /* bisa kamu sesuaikan, atau pakai aspect ratio */
+      border-radius: 5px; /* opsional */
+      display: flex;
+      flex-shrink: 0;
+    }
+
     
