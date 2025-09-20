@@ -14,6 +14,9 @@ function exploreB() {
     menu3.style.top='-790%'
     const arrow3 = document.getElementById('arrow3')
     arrow3.style.rotate = '0deg'
+    const main1 = document.getElementById('main1')
+    main1.style.visibility = "hidden"
+    
     
     
 }
@@ -24,6 +27,8 @@ const menu2 = document.getElementById('menu2')
     const arrow2 = document.getElementById('arrow2')
     arrow2.style.rotate = '0deg'
     arrow2.style.transition = '1s'
+    const main1 = document.getElementById('main1')
+    main1.style.visibility = "visible"
     
 }
 
@@ -42,6 +47,7 @@ function newsB() {
     const arrow3 = document.getElementById('arrow3')
     arrow3.style.rotate = '0deg'
     
+    
 }
 
 function close1() {
@@ -49,6 +55,8 @@ function close1() {
     menu1.style.left="-100%"
     const gambar1 = document.getElementById('gambar1')
     gambar1.style.rotate = "0deg"
+    const main1 = document.getElementById('main1')
+    main1.style.visibility = "visible"
     
     
 
@@ -62,6 +70,8 @@ function tutup3() {
     arrow3.style.transition='1s'
     const menu2 = document.getElementById('menu2')
     menu2.style.top="-790%"
+    const main1 = document.getElementById('main1')
+    main1.style.visibility = "visible"
     
 }
 
@@ -79,4 +89,5 @@ function multiB() {
     menu1.style.left="-105%"
     const arrow1 = document.getElementById('gambar1')
     arrow1.style.rotate = '0deg'
+    
 }

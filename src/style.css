@@ -559,15 +559,20 @@ header nav .bungkus1-menu div.menu2  div.alam h1.deskripsi{
 /*  MAIN START  */
 
 
-.menu1{
+/* MAIN 1 START */
+
+
+main .menu1{
     max-height: 95vh;
+    background-image: url(../assets/foto/gambar2.jpg);
+   
 }
 
 main .menu1 img{
     top:10;
     width:  100%;
     height: 95%;
-    position: relative;
+  
 }
 
 main .menu1 h1{
@@ -616,21 +621,35 @@ main .menu1 a{
 }
 
 main .menu1 a:hover{
-    transform: scale(0.8);
+    transform: scale(0.9);
+    cursor: pointer;
+    transition: 1s;
 }
 
-main .menu1 .tombol a h1{
+main .menu1 .tombolU{
+    height:8vh ;
+    width: 40vh;
+}
+
+main .menu1 .tombolU a h1{
     position: absolute;
     display: grid;
     height: 8vh;
     width: 40vh;
     font-family: Inter;
-    color: hwb(0 78% 22%);
+    color: hwb(0 93% 7%);
     font-size: 3.7vh;
     top: 23%;
     
     font-weight: bold;
     left: 12%;
+   
+}
+
+
+
+main .menu1 .tombolU:hover a h1{
+    transform: scale(0.8);
    
 }
 
@@ -647,7 +666,7 @@ main .menu1 .mini-text{
     position: relative;
     max-width: 100%;    
 max-height: fit-content;
-margin-top: 79vh;
+margin-top: 70vh;
 
 }
 
@@ -695,6 +714,412 @@ main .menu1 .textK{
     rotate: -40deg;
     margin-top: 2vh;
 }
+
+
+
+/* MAIN 1 END */
+
+
+
+
+
+
+/* MAIN 2 START */
+
+main .menu2{
+    visibility: visible;
+}
+
+main .coloum2{
+      display: flex;
+      gap: 100vh;
+      /* padding-left: 7vh; */
+      margin: 9vh;
+    }
+    
+    main .coloum2 li{
+      list-style: none;
+      /* font-size: 40px; */
+      font-weight: bold;
+    }
+
+    main .coloum2 .pence1{
+      font-size: 45px;
+    }
+
+    main .coloum2 .pencet{
+      font-size: 20px;
+      margin-top: 20px;
+    }
+
+    main .coloum2 .pencet:hover{
+      cursor: pointer;
+    }
+
+    main .coloum3{
+      display: flex;
+      gap :20px;
+      padding-left: 10vh;
+    }
+
+    main .coloum3 .kartu1 h2{
+      position: absolute;
+      display: inline-block;
+      color: aliceblue;
+      position: absolute;
+      padding: 6px 10px;
+      font-size: 14px;
+      color: white;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+      left: 13vh;
+      font-size: 14px;
+      /* background: rgba(0,0,0,0.5); semi-transparan supaya terbaca */
+    }
+
+    main .coloum3 .kartu1 h3{
+      position: absolute;
+      display: inline-block;
+      color: aliceblue;
+      left: 14vh;
+      top: 170%;
+      font-size: 12px;
+    }
+
+    main .coloum3 .kartu1 h4{
+      position: absolute;
+      display: inline-block;
+      color: aliceblue;
+      left: 14vh;
+      top: 174%;
+      font-size: 25px;
+      
+    }
+
+    main .coloum3 .kartu1 img{
+      height: 58vh;
+      position: relative;
+      filter: brightness(40%);
+    }
+    
+    main .coloum3 .kartu2 h2{
+      position: absolute;
+      display: inline-block;
+      color: aliceblue;
+      position: absolute;
+      padding: 6px 10px;
+      font-size: 14px;
+      color: white;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+      font-size: 14px;
+      right: 41%;
+      /* background: rgba(0,0,0,0.5); semi-transparan supaya terbaca */
+    }
+
+    main .coloum3 .kartu2 h3{
+      position: absolute;
+      display: inline-block;
+      color: aliceblue;
+      font-size: 12px;
+      right: 41.2%;
+      top:169.8%;
+    }
+
+    main .coloum3 .kartu2 h4{
+      position: absolute;
+      display: inline-block;
+      color: aliceblue;
+      right: 32.5%;
+      top:174.5%;
+      font-size: 20px;
+    }
+
+    main .coloum3 .kartu2 img{
+      height: 57.9vh;
+      width: 40vh;
+      position: relative;
+      filter: brightness(40%);
+    }
+
+    main .coloum3{
+      gap: 10px;
+    }
+
+    .kartu1:hover{
+        border: 3px solid hsl(219, 100%, 50%) ;
+        height:58.9vh;
+        cursor: pointer;
+    }
+
+    .kartu2:hover{
+        border: 3px solid hsl(219, 100%, 50%) ;
+        height:58.9vh;
+        cursor: pointer;
+    }
+
+    .kartu3:hover{
+        border: 3px solid hsl(219, 100%, 50%) ;
+        height:29.6vh;
+        cursor: pointer;
+    }
+
+    .kartu4:hover{
+        border: 3px solid hsl(219, 100%, 50%) ;
+        height:29.7vh;
+        cursor: pointer;
+    }
+
+    main .coloum3 .kartu3 h2{
+      position: absolute;
+      display: inline-block;
+      color: aliceblue;
+      padding: 6px 10px;
+      font-size: 14px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+      right: 22%;
+    }
+
+    main .coloum3 .kartu3 h3{
+      display: inline-block;
+      position: absolute;
+      font-size: 12px;
+      right: 22.5%;
+      top: 139vh;
+      color: aliceblue;
+    }
+
+    main .coloum3 .kartu3 h4{
+      display: inline-block;
+      position: absolute;
+      color: aliceblue;
+      right: 14%;
+      top:145vh;
+      font-size: 20px;
+      }
+
+    main .coloum3 .kartu3 img{
+      height: 28.6vh;
+      width: 55vh;
+      position: relative;
+      filter: brightness(40%);
+    }
+
+    main .coloum3 .kartu4 h2{
+      display: inline-block;
+      position: absolute;
+      font-size: 12px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+      padding: 6px 10px;
+      right: 23%;
+      color: aliceblue;
+    }
+
+    main .coloum3 .kartu4 h3{
+      display: inline-block;
+      position: absolute;
+      right: 22.5%;
+      top: 170%;
+      font-size: 12px;
+      color: aliceblue;
+    }
+
+    main .coloum3 .kartu4 h4{
+      display: inline-block;
+      position: absolute;
+      right: 12%;
+      top: 175%;
+      color: aliceblue;
+      font-size: 20px;
+    }
+
+    main .coloum3 .kartu4 img{
+      height: 28.6vh;
+      width: 55vh;
+      position: relative;
+      filter: brightness(40%);
+    }
+
+   
+
+/* ARTICLE START */
+
+
+main .menu2 .article{
+    display: flex;
+    gap: 1%;
+   max-width: 90%;
+   margin-left:5%;
+   margin-top: 3%;
+    
+}
+
+main .menu2 .article1:hover{
+    border: 3px solid hsl(219, 100%, 50%) ;
+    cursor: pointer;
+    
+}
+
+main .menu2 .article2:hover{
+    border: 3px solid hsl(219, 100%, 50%) ;
+    cursor: pointer;
+    
+}
+
+main .menu2 .article3:hover{
+    border: 3px solid hsl(219, 100%, 50%) ;
+    cursor: pointer;
+    
+}
+
+main .menu2 .article4:hover{
+    border: 3px solid hsl(219, 100%, 50%) ;
+    cursor: pointer;
+    
+}
+
+main .menu2 .article ul.text{
+    max-width: 100%;
+}
+
+main .menu2 .article ul li{
+    margin-top: 3vh;
+    list-style: none;
+    color: #000000;
+    font-size: small;
+    font-weight: bold;
+    
+}
+
+main .menu2 .article ul li.top{
+    font-family: DM-Mono;
+    font-weight: lighter;
+    
+}
+
+main .menu2 .article ul li.bottom{
+    font-family: DM-Mono;
+    font-weight: lighter;
+    
+}
+
+main .menu2 .article img{
+    width: 15vh;
+    height: 15vh;
+    position: relative;
+    border-radius: 69px;
+    margin-top: 10%;
+}
+
+
+main .menu2 .article .article1{
+    display: flex;
+
+    
+}
+
+
+/*  */
+
+main .article .article2{
+    display: flex;
+    
+}
+
+/*  */
+
+main .article .article3{
+    display: flex;
+    
+}
+
+/*  */
+
+main .article .article4{
+    display: flex;
+    
+}
+
+
+
+
+
+
+
+
+
+/* ARTICLE END */
+
+
+
+
+
+
+
+/* COLOUM 4 START */
+
+
+ main .coloum4{
+      background-color: black;
+      display: flex;
+      
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-shrink: 0;
+    }
+
+.coloum4 .teksnya h1{
+    font-size: smaller;
+    top: 225%;
+    width: 100vh;
+   
+}
+
+    main .coloum4 .teksnya{
+    color: white;
+    background-color: #000;
+    width: 20vh;
+    display: grid;
+    }
+
+    .video iframe {
+      width: 110vh;
+      height: 70vh;  /* bisa kamu sesuaikan, atau pakai aspect ratio */
+      border-radius: 5px; /* opsional */
+      display: flex;
+      flex-shrink: 0;
+    }
+
+
+
+/* COLOUM 4 END */
+
+
+
+
+
+
+
+/* MAIN 2 END */
+
+
+/* COLOUM 5 START */
+
+
+
+
+
+
+
+/* COLOUM 5 END */
+
+
+
 
 
 
